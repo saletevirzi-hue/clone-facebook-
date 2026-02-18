@@ -1,0 +1,138 @@
+:root {
+    --color-white: #ffffff;
+    --color-gray: #f0f2f5;
+    --color-gray-2: #dddfe2;
+    --color-blue: #1877f2;
+    --color-blue-2: #166fe5;
+    --color-dark: #1c1e21;
+    --color-green: #42b72a;
+    --color-green-2: #36a420;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--color-gray);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 90vh;
+}
+
+.content {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    align-items: center;
+    width: 70%;
+}
+.content-info {
+    width: 600px;
+}
+
+.content-info h1 {
+    color: var(--color-blue);
+    font-size: 4rem;
+    margin-bottom: 10px;
+}
+
+.content-info h3 {
+    font-size: 1.8rem;
+    font-weight: 500;
+    color: var(--color-dark);
+}
+
+.content-login {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 350px;
+    gap: 1rem;
+}
+
+.content-login-box {
+    background-color: var(--color-white);
+    padding: 1rem;
+    width: 100%;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 8px 16px rgba(0, 0, 0, 0.1);
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+.inputs {
+    width: 100%;
+    padding: 15px;
+    height: 52px;
+    border: 1px solid var(--color-gray-2);
+    border-radius: 6px;
+    outline: none;
+    font-size: 17px;
+}
+
+.inputs:focus {
+    border-color: var(--color-blue);
+    box-shadow: 0 0 0 2px #e7f3ff;
+}
+
+.btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    color: var(--color-white);
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn-enter {
+    background-color: var(--color-blue);
+}
+
+.btn-enter:hover {
+    background-color: var(--color-blue-2);
+}
+
+.forgot-password {
+    color: var(--color-blue);
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+hr {
+    width: 100%;
+    border: 0.5px solid var(--color-gray-2);
+}
+
+.btn-create-account {
+    background-color: var(--color-green);
+    width: auto;
+    padding: 0 16px;
+    height: 48px;
+}
+
+.btn-create-account:hover {
+    background-color: var(--color-green-2);
+}
+
+.content-login p {
+    font-size: 14px;
+    text-align: center;
+    margin-top: 10px;
+}
